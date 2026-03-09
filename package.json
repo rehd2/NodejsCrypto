@@ -1,0 +1,21 @@
+{
+    "name": "nodejscrypto",
+    "version": "1.0.0",
+    "description": "```js \r HASH --> './hash.js'\r SALT --> './salt.js'\r HMAC --> './hmac.js'\r SYMMETRIC_ENCRYPTION --> './symmetricEncrypt.js'\r KEYPAIR --> './keypair.js'\r ASYMETRIC_ENCRYPTION --> './asymetricEncrypt.js'\r SIGNING --> './sign.js'\r ```",
+    "main": "hash.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/rehd2/NodejsCrypto.git"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "type": "module",
+    "bugs": {
+        "url": "https://github.com/rehd2/NodejsCrypto/issues"
+    },
+    "homepage": "https://github.com/rehd2/NodejsCrypto#readme"
+}
